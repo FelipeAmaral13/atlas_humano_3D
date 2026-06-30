@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Atlas AR - Plataforma Multissistêmica</title>
+    <link rel="stylesheet" href="/style.css">
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body>
+
+<!-- ═══════════════════════════════ TELA HOME ═══════════════════════════════ -->
+<div id="view-home" class="view-section active">
+    <div class="home-header">
+        <h1>ATLAS ANATÔMICO 3D</h1>
+        <p>Selecione um sistema estrutural para inicializar o laboratório de Realidade Aumentada</p>
+    </div>
+
+    <model-viewer src="/human_body.glb" camera-controls auto-rotate interaction-prompt="none"
+        style="width:100%;height:100%;background-color:transparent;">
+
+        <button class="body-hotspot" slot="hotspot-cardio"
+            data-sistema="cardiovascular" data-label="Sistema Cardiovascular"
+            data-position="0.0919256037658335m 0.5466447742056255m 0.12431103856690573m"
+            data-normal="0.2973740364473968m 0.39051867818120356m 0.8712427012254325m"></button>
+
+        <button class="body-hotspot lung" slot="hotspot-resp"
+            data-sistema="respiratorio" data-label="Sistema Respiratório"
+            data-position="-0.1m 0.55m 0.1m" data-normal="0 0 1"></button>
+
+        <button class="body-hotspot digest" slot="hotspot-digest"
+            data-sistema="digestivo" data-label="Estômago"
+            data-position="0m 0.25m 0.1m" data-normal="0 0 1"></button>
+    </model-viewer>
+
+    <div class="home-legenda">
+        <div class="legenda-titulo">Sistemas disponíveis</div>
+        <div class="legenda-item"><span class="legenda-dot cardio"></span>Cardiovascular</div>
+        <div class="legenda-item"><span class="legenda-dot resp"></span>Respiratório</div>
+        <div class="legenda-item"><span class="legenda-dot digest"></span>Estômago</div>
+    </div>
+</div>
+
+<!-- ══════════════════════════════ TELA INTRO ═══════════════════════════════ -->
+<div id="view-intro" class="view-section">
+    <div class="intro-card">
+        <div id="intro-badge" class="intro-badge">Módulo</div>
+        <h2 id="intro-titulo">Título</h2>
+        <p id="intro-objetivo" class="intro-objetivo"></p>
+        <ul id="intro-topicos" class="intro-topicos"></ul>
+        <div class="intro-instrucao">
+            <strong>Como usar:</strong> Imprima o marcador ArUco <strong id="intro-aruco-id"></strong>
+            e posicione-o na frente da câmera. O modelo 3D aparecerá ancorado sobre o marcador.
+            Use o <strong>Modo Aula</strong> para navegar pelas estruturas com descrições progressivas.
+        </div>
+        <button id="btn-iniciar" class="btn-iniciar">Iniciar Laboratório AR</button>
+    </div>
+</div>
+
+<!-- ════════════════════════════════ TELA AR ════════════════════════════════ -->
+<div id="view-ar" class="view-section">
+    <img id="video-bg" src="" alt="Câmera">
+
+    <model-viewer id="modelo-cardiovascular" class="modelo-anatomico"
+        src="/heart_-_animated_anatomical_3d_model.glb"
+        camera-orbit="0deg 75deg 105%" camera-controls autoplay shadow-intensity="1">
+        <button class="Hotspot" slot="hotspot-3"
+            data-surface="0 0 1323 1324 528 3.119 -1.833 -0.286"
+            data-orbit="0deg 45deg 2m" data-target="auto auto auto"
+            onclick="focarHotspot(0)">
+            <div class="HotspotAnnotation">Aorta</div>
+        </button>
+        <button class="Hotspot" slot="hotspot-6"
+            data-surface="0 0 627 626 893 -2.439 1.546 1.893"
+            data-orbit="45deg 60deg 2m" data-target="auto auto auto"
+            onclick="focarHotspot(1)">
+            <div class="HotspotAnnotation">Tronco Pulmonar</div>
+        </button>
+        <button class="Hotspot" slot="hotspot-9"
+            data-surface="0 0 283 289 290 -3.374 -0.479 4.853"
+            data-orbit="-45deg 90deg 2m" data-target="auto auto auto"
+            onclick="focarHotspot(2)">
+            <div class="HotspotAnnotation">Ventrículo Direito</div>
+        </button>
+        <button class="Hotspot" slot="hotspot-10"
+            data-surface="0 0 358 359 360 -0.307 5.016 -3.709"
+            data-orbit="45deg 90deg 2m" data-target="auto auto auto"
+            onclick="focarHotspot(3)">
+            <div class="HotspotAnnotation">Ventrículo Esquerdo</div>
+        </button>
+    </model-viewer>
+
+    <model-viewer id="modelo-respiratorio" class="modelo-anatomico"
+        src="/Meshy_AI_Human_lungs_3D_model__0506165807_texture.glb"
+        camera-orbit="0deg 75deg 105%" camera-controls shadow-intensity="1">
+        <button class="Hotspot" slot="hotspot-1"
+            data-position="0.018662079874613186m 0.9731110603089501m 0.25822816857483577m"
+            data-normal="0.22160070388130787m 0.0947377621183692m 0.9705245408891586m"
+            data-orbit="0deg 45deg 1.5m" data-target="auto auto auto"
+            onclick="focarHotspot(0)"></button>
+        <button class="Hotspot" slot="hotspot-2"
+            data-position="-0.3122528436132974m 0.6762182288749892m 0.2000334315971406m"
+            data-normal="-0.32141683814352573m 0.7692237319727593m 0.5522554357611333m"
+            data-orbit="45deg 60deg 1.5m" data-target="auto auto auto"
+            onclick="focarHotspot(1)"></button>
+        <button class="Hotspot" slot="hotspot-3"
+            data-position="0.30783339126560094m 0.6544324881326908m 0.21570198073804558m"
+            data-normal="0.33870722463402864m 0.6444387969837242m 0.6855479946166309m"
+            data-orbit="-45deg 90deg 1.5m" data-target="auto auto auto"
+            onclick="focarHotspot(2)"></button>
+        <button class="Hotspot" slot="hotspot-4"
+            data-position="0.09015062564175738m 0.33430856696615563m 0.25953288961348253m"
+            data-normal="-0.07586656689525394m 0.3748560800837261m 0.9239735836330989m"
+            data-orbit="0deg 90deg 1m" data-target="auto auto auto"
+            onclick="focarHotspot(3)"></button>
+        <button class="Hotspot" slot="hotspot-5"
+            data-position="0.5040887914191646m 0.0308719880896835m 0.34372857901115683m"
+            data-normal="0.1757615463345028m -0.08104427732355653m 0.9810910783119002m"
+            data-orbit="-60deg 90deg 1m" data-target="auto auto auto"
+            onclick="focarHotspot(4)"></button>
+        <button class="Hotspot" slot="hotspot-6"
+            data-position="0.8111524495775497m -0.4601608285803189m 0.10730910391243942m"
+            data-normal="0.8800824944798157m 0.05113744082148942m 0.4720590694567938m"
+            data-orbit="-90deg 90deg 1m" data-target="auto auto auto"
+            onclick="focarHotspot(5)"></button>
+    </model-viewer>
+
+    <model-viewer id="modelo-digestivo" class="modelo-anatomico"
+        src="/stomach_-_organ.glb"
+        camera-orbit="0deg 75deg 120%" camera-controls shadow-intensity="1">
+        <button class="Hotspot" slot="hotspot-1"
+            data-position="0m 0.05m 0.08m" data-normal="0 0 1"
+            data-orbit="0deg 60deg 1.5m" data-target="auto auto auto"
+            onclick="focarHotspot(0)">
+            <div class="HotspotAnnotation">Cárdia</div>
+        </button>
+        <button class="Hotspot" slot="hotspot-2"
+            data-position="0.06m 0.08m 0.06m" data-normal="1 0.3 0.5"
+            data-orbit="60deg 60deg 1.5m" data-target="auto auto auto"
+            onclick="focarHotspot(1)">
+            <div class="HotspotAnnotation">Fundo Gástrico</div>
+        </button>
+        <button class="Hotspot" slot="hotspot-3"
+            data-position="0m 0m 0.08m" data-normal="0 0 1"
+            data-orbit="0deg 75deg 1.5m" data-target="auto auto auto"
+            onclick="focarHotspot(2)">
+            <div class="HotspotAnnotation">Corpo</div>
+        </button>
+        <button class="Hotspot" slot="hotspot-4"
+            data-position="-0.05m -0.05m 0.07m" data-normal="-0.5 -0.5 0.7"
+            data-orbit="-60deg 75deg 1.5m" data-target="auto auto auto"
+            onclick="focarHotspot(3)">
+            <div class="HotspotAnnotation">Antro Pilórico</div>
+        </button>
+        <button class="Hotspot" slot="hotspot-5"
+            data-position="-0.07m -0.06m 0.05m" data-normal="-0.8 -0.4 0.5"
+            data-orbit="-90deg 80deg 1.2m" data-target="auto auto auto"
+            onclick="focarHotspot(4)">
+            <div class="HotspotAnnotation">Piloro</div>
+        </button>
+    </model-viewer>
+
+    <!-- ── TOP BAR ── -->
+    <div class="top-bar">
+        <div class="top-left">
+            <button id="btn-fechar" class="btn-ui">Encerrar</button>
+            <div id="status-box" class="status-box">Aguardando Leitura...</div>
+            <div class="nivel-selector">
+                <button class="nivel-btn ativo" data-nivel="leigo">Leigo</button>
+                <button class="nivel-btn" data-nivel="estudante">Estudante</button>
+                <button class="nivel-btn" data-nivel="clinico">Clínico</button>
+            </div>
+        </div>
+        <div class="top-right">
+            <div id="modulo-titulo" style="font-weight:bold;background:rgba(0,0,0,0.5);padding:10px;border-radius:8px;"></div>
+        </div>
+    </div>
+
+    <!-- ── PAINEL DE INFO ── -->
+    <div id="info-panel">
+        <div id="info-title">Estrutura</div>
+        <div id="info-tag">Classificação</div>
+        <div id="info-desc"></div>
+        <div id="quiz-panel">
+            <div class="quiz-pergunta" id="quiz-pergunta"></div>
+            <div class="quiz-opcoes" id="quiz-opcoes"></div>
+            <div class="quiz-feedback" id="quiz-feedback"></div>
+        </div>
+    </div>
+
+    <!-- ── HUD INFERIOR ── -->
+    <div class="bottom-hud">
+        <div class="playback-controls">
+            <button id="btn-playpause" class="btn-ui" style="width:100px;">Pausar</button>
+            <div class="bpm-container">
+                <div class="bpm-header">
+                    <div class="slider-label">Frequência / Velocidade</div>
+                    <div id="bpm-label">Repouso (60 BPM)</div>
+                </div>
+                <input type="range" id="bpm-slider" min="0.1" max="3.0" step="0.05" value="1">
+                <div class="bpm-ticks">
+                    <span class="bpm-tick">Bradicardia</span>
+                    <span class="bpm-tick atual" id="bpm-tick-atual">Repouso</span>
+                    <span class="bpm-tick">Esforço máx.</span>
+                </div>
+            </div>
+        </div>
+        <div class="tour-controls">
+            <div class="tour-label">Modo Aula:</div>
+            <button id="btn-tour-anterior" class="btn-ui">←</button>
+            <div id="tour-step" class="tour-indicator">Livre</div>
+            <button id="btn-tour-proximo" class="btn-ui">→</button>
+        </div>
+    </div>
+</div>
+
+<script src="/main.js"></script>
+</body>
+</html>

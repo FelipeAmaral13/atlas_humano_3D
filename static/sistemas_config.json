@@ -1,0 +1,351 @@
+{
+  "cardiovascular": {
+    "idModelo": "modelo-cardiovascular",
+    "idAruco": 0,
+    "titulo": "MÓDULO CARDIOVASCULAR",
+    "intro": {
+      "badge": "Sistema Cardiovascular",
+      "titulo": "O Motor do Corpo Humano",
+      "objetivo": "Ao final desta aula você será capaz de identificar as quatro câmaras cardíacas, os grandes vasos e compreender o trajeto do sangue na circulação sistêmica e pulmonar.",
+      "topicos": [
+        "Anatomia macroscópica do coração (câmaras, válvulas e grandes vasos)",
+        "Diferença entre circulação sistêmica e circulação pulmonar",
+        "Função hemodinâmica de cada câmara cardíaca",
+        "Correlação entre frequência cardíaca e demanda metabólica"
+      ]
+    },
+    "temAnimacao": true,
+    "pontos": [
+      {
+        "id": "hotspot-3",
+        "n": "Artéria Aorta",
+        "t": "Grande Circulação",
+        "d": {
+          "leigo": "É o maior vaso do corpo. Sai do coração levando sangue rico em oxigênio para todo o organismo, como uma mangueira central que abastece toda a casa.",
+          "estudante": "Origina-se no ventrículo esquerdo após a válvula aórtica e distribui sangue oxigenado para a circulação sistêmica. Divide-se em aorta ascendente, arco aórtico e aorta descendente.",
+          "clinico": "Origina-se no ventrículo esquerdo com pressão sistólica normal de 120 mmHg. O arco emite os troncos braquiocefálico, carótida comum esquerda e subclávia esquerda. Aneurismas > 5,5 cm têm indicação cirúrgica eletiva."
+        },
+        "quiz": {
+          "pergunta": "De qual câmara cardíaca a aorta se origina?",
+          "opcoes": ["Átrio esquerdo", "Ventrículo esquerdo", "Ventrículo direito", "Átrio direito"],
+          "correta": 1,
+          "feedback": "Correto! O ventrículo esquerdo ejeta sangue oxigenado para a aorta com alta pressão."
+        }
+      },
+      {
+        "id": "hotspot-6",
+        "n": "Tronco Pulmonar",
+        "t": "Pequena Circulação",
+        "d": {
+          "leigo": "É o vaso que leva o sangue \"cansado\" (sem oxigênio) do coração até os pulmões para ser renovado. É como enviar roupas sujas à lavanderia.",
+          "estudante": "Origina-se no ventrículo direito e transporta sangue desoxigenado para os pulmões. Bifurca-se nas artérias pulmonares direita e esquerda, onde ocorre a hematose alveolar.",
+          "clinico": "Pressão arterial pulmonar normal: 25/10 mmHg (média 15 mmHg). Hipertensão pulmonar é definida por PAP média > 20 mmHg em repouso. A embolia pulmonar maciça pode causar cor pulmonale agudo."
+        },
+        "quiz": {
+          "pergunta": "Qual tipo de sangue circula no tronco pulmonar?",
+          "opcoes": ["Oxigenado", "Desoxigenado", "Misto", "Arterial sistêmico"],
+          "correta": 1,
+          "feedback": "Correto! O tronco pulmonar é exceção à regra — é uma artéria que transporta sangue venoso (desoxigenado) rumo aos pulmões."
+        }
+      },
+      {
+        "id": "hotspot-9",
+        "n": "Ventrículo Direito",
+        "t": "Câmara de Baixa Pressão",
+        "d": {
+          "leigo": "É uma das quatro câmaras do coração. Ele recebe o sangue \"usado\" do átrio direito e empurra para os pulmões com pouca força — é um trabalho leve comparado ao lado esquerdo.",
+          "estudante": "Câmara de baixa pressão (25 mmHg sistólica) que impulsiona sangue desoxigenado através da valva pulmonar para a circulação pulmonar. Sua parede é mais delgada que a do ventrículo esquerdo.",
+          "clinico": "Pressão sistólica: 15–25 mmHg. Disfunção de VD é marcador de gravidade na TEP maciça, infarto de VD e hipertensão pulmonar. Sinal de McConnell (acinesia da parede livre com motilidade apical preservada) é patognomônico de TEP."
+        },
+        "quiz": {
+          "pergunta": "Por que a parede do ventrículo direito é mais fina que a do esquerdo?",
+          "opcoes": [
+            "Porque bombeia menos sangue",
+            "Porque trabalha contra menor resistência (circulação pulmonar)",
+            "Porque recebe menos nutrientes",
+            "Por ser a primeira câmara a se formar no embrião"
+          ],
+          "correta": 1,
+          "feedback": "Exato! A espessura miocárdica é proporcional à resistência vascular vencida. A pulmonar oferece ~6× menos resistência que a sistêmica."
+        }
+      },
+      {
+        "id": "hotspot-10",
+        "n": "Ventrículo Esquerdo",
+        "t": "Câmara de Alta Pressão",
+        "d": {
+          "leigo": "É a câmara mais poderosa do coração. Ela recebe o sangue fresco dos pulmões e o empurra com força para o resto do corpo — como uma bomba d'água potente.",
+          "estudante": "Câmara de alta pressão que recebe sangue oxigenado do átrio esquerdo e o ejeta para a aorta através da valva aórtica. Fração de ejeção normal: 55–70%.",
+          "clinico": "Pressão sistólica: 100–140 mmHg. Hipertrofia concêntrica (sobrecarga pressórica) vs. dilatação excêntrica (sobrecarga volumétrica). FE < 40% define IC com fração de ejeção reduzida (ICFEr)."
+        },
+        "quiz": {
+          "pergunta": "O que é fração de ejeção (FE)?",
+          "opcoes": [
+            "Volume total de sangue no ventrículo",
+            "Percentual do volume diastólico final ejetado a cada sístole",
+            "Pressão máxima do ventrículo",
+            "Frequência de contração por minuto"
+          ],
+          "correta": 1,
+          "feedback": "Correto! FE = Volume Sistólico / Volume Diastólico Final × 100. Normal: 55–70%."
+        }
+      }
+    ]
+  },
+
+  "respiratorio": {
+    "idModelo": "modelo-respiratorio",
+    "idAruco": 1,
+    "titulo": "MÓDULO RESPIRATÓRIO",
+    "intro": {
+      "badge": "Sistema Respiratório",
+      "titulo": "A Usina de Oxigenação",
+      "objetivo": "Ao final desta aula você será capaz de identificar as principais estruturas do sistema respiratório, compreender o trajeto do ar e a função de cada componente na hematose.",
+      "topicos": [
+        "Vias aéreas superiores e inferiores (traqueia, brônquios, bronquíolos)",
+        "Anatomia comparativa dos pulmões direito e esquerdo",
+        "Função da pleura e suas implicações clínicas",
+        "Mecânica ventilatória e troca gasosa alveolar"
+      ]
+    },
+    "temAnimacao": false,
+    "pontos": [
+      {
+        "id": "hotspot-1",
+        "n": "Traqueia",
+        "t": "Via Aérea Principal",
+        "d": {
+          "leigo": "É o tubo que leva o ar da garganta até os pulmões. Os anéis de cartilagem que você pode sentir no pescoço fazem parte dela — impedem que ela colapse quando você respira.",
+          "estudante": "Tubo fibrocartilaginoso de ~12 cm, sustentado por 16–20 anéis de cartilagem hialina em forma de \"C\" (fechados posteriormente pelo músculo traqueal). Bifurca-se na carina em brônquios-fonte direito e esquerdo.",
+          "clinico": "Diâmetro interno: 15–20 mm. O brônquio-fonte direito é mais vertical (25°), o esquerdo é mais horizontal (45°) — por isso corpos estranhos tendem ao pulmão direito. Ponto de referência de intubação: ângulo esternal (T4–T5)."
+        },
+        "quiz": {
+          "pergunta": "Por que corpos estranhos aspirados vão mais frequentemente ao pulmão direito?",
+          "opcoes": [
+            "Porque o pulmão direito é maior",
+            "Porque o brônquio direito é mais vertical e de maior calibre",
+            "Porque o lado direito tem mais pressão",
+            "Por diferença de ventilação"
+          ],
+          "correta": 1,
+          "feedback": "Correto! O ângulo menos agudo do brônquio-fonte direito favorece a trajetória de corpos estranhos por gravidade."
+        }
+      },
+      {
+        "id": "hotspot-2",
+        "n": "Pulmão Direito",
+        "t": "Órgão Trilobado",
+        "d": {
+          "leigo": "O pulmão direito é maior e tem três partes (lobos). Ele ocupa o lado direito do tórax e trabalha em conjunto com o esquerdo para colocar oxigênio no sangue.",
+          "estudante": "Dividido em três lobos (superior, médio e inferior) pelas fissuras oblíqua e horizontal. Possui 10 segmentos broncopulmonares. É maior que o esquerdo por não ter a incisura cardíaca.",
+          "clinico": "Drenagem linfática para linfonodos hilares ipsilaterais e mediastinais. Na pneumonia lobar direita, consolidação do lobo médio pode silenciar a borda cardíaca direita (sinal da silhueta). Volume: ~60% da capacidade pulmonar total."
+        },
+        "quiz": {
+          "pergunta": "Quantos lobos tem o pulmão direito?",
+          "opcoes": ["Dois", "Três", "Quatro", "Um"],
+          "correta": 1,
+          "feedback": "Correto! Direito tem 3 lobos (superior, médio, inferior); esquerdo tem 2 (superior e inferior)."
+        }
+      },
+      {
+        "id": "hotspot-3",
+        "n": "Pulmão Esquerdo",
+        "t": "Órgão Bilobado",
+        "d": {
+          "leigo": "O pulmão esquerdo é ligeiramente menor porque divide espaço com o coração. Tem só duas partes (lobos), mas funciona igualmente bem.",
+          "estudante": "Dividido em dois lobos (superior e inferior) pela fissura oblíqua. Apresenta a língula (correspondente ao lobo médio direito) e a incisura cardíaca, que acomoda o ventrículo esquerdo.",
+          "clinico": "A língula (segmentos S4 e S5 do lobo superior) é clinicamente relevante como sítio de atelectasias em pacientes acamados. A incisura cardíaca reduz o volume em ~200 mL vs. o pulmão direito."
+        },
+        "quiz": {
+          "pergunta": "O que é a língula pulmonar?",
+          "opcoes": [
+            "Uma estrutura do pulmão direito",
+            "O equivalente ao lobo médio no pulmão esquerdo",
+            "A cartilagem que protege o pulmão",
+            "O hilo pulmonar esquerdo"
+          ],
+          "correta": 1,
+          "feedback": "Correto! A língula (segmentos S4 e S5) é o equivalente funcional ao lobo médio direito."
+        }
+      },
+      {
+        "id": "hotspot-4",
+        "n": "Brônquios",
+        "t": "Vias de Condução",
+        "d": {
+          "leigo": "São os \"galhos\" que saem da traqueia e se dividem dentro de cada pulmão, distribuindo o ar como uma árvore distribui seiva pelos galhos.",
+          "estudante": "Os brônquios-fonte bifurcam-se em brônquios lobares e depois segmentares. Possuem cartilagem nas paredes (ao contrário dos bronquíolos). Conduzem ar sem participar da troca gasosa.",
+          "clinico": "A obstrução brônquica causa atelectasia do segmento correspondente. Broncoscopia terapêutica pode desobstruir coágulos ou tumores endobrônquicos. O brônquio do lobo médio (direito) é o mais suscetível à síndrome do lobo médio por compressão ganglionar."
+        },
+        "quiz": {
+          "pergunta": "Qual é a principal diferença entre brônquios e bronquíolos?",
+          "opcoes": [
+            "Bronquíolos são maiores",
+            "Brônquios possuem cartilagem nas paredes; bronquíolos não",
+            "Bronquíolos participam da troca gasosa; brônquios não",
+            "Brônquios ficam apenas fora do pulmão"
+          ],
+          "correta": 1,
+          "feedback": "Exato! A ausência de cartilagem nos bronquíolos os torna dependentes da pressão transpulmonar para permanecerem abertos."
+        }
+      },
+      {
+        "id": "hotspot-5",
+        "n": "Bronquíolos",
+        "t": "Microvias Respiratórias",
+        "d": {
+          "leigo": "São os tubinhos muito finos que chegam até as bolsinhas de ar (alvéolos). Quando eles ficam fechados — como na asma — fica difícil respirar.",
+          "estudante": "Vias sem cartilagem que regulam o fluxo de ar até os alvéolos. Os bronquíolos terminais (~16ª geração) conduzem ar; os respiratórios (~17ª–19ª) já participam da troca gasosa.",
+          "clinico": "Broncoespasmo (contração do músculo liso bronquiolar) eleva a resistência das vias aéreas — mecanismo central da asma. Broncodilatadores β2-agonistas relaxam o músculo liso via cAMP. Obstrução fixa = DPOC; reversível = asma."
+        },
+        "quiz": {
+          "pergunta": "Qual mecanismo causa broncoespasmo na asma?",
+          "opcoes": [
+            "Colapso da cartilagem brônquica",
+            "Contração do músculo liso bronquiolar + edema + hipersecreção",
+            "Obstrução por corpo estranho",
+            "Destruição dos alvéolos"
+          ],
+          "correta": 1,
+          "feedback": "Correto! O broncoespasmo asmático é a tríade: contração muscular + edema de mucosa + hipersecreção de muco."
+        }
+      },
+      {
+        "id": "hotspot-6",
+        "n": "Pleura",
+        "t": "Membrana Serosa",
+        "d": {
+          "leigo": "É um \"envelope\" de duas camadas que envolve cada pulmão. Entre as camadas há um líquido fino que age como lubrificante, fazendo o pulmão deslizar suavemente ao respirar.",
+          "estudante": "Membrana serosa dupla: pleura visceral (adere ao pulmão) e parietal (reveste a cavidade). O espaço pleural contém ~15 mL de líquido. Pressão negativa intrapleural (−5 cmH₂O) mantém o pulmão expandido.",
+          "clinico": "Pneumotórax = entrada de ar no espaço pleural → colapso pulmonar. Derrame pleural = acúmulo de líquido (> 200 mL visível na radiografia). Transudato (IC, cirrose) vs. exsudato (Critérios de Light). Pneumotórax hipertensivo: emergência com desvio de mediastino."
+        },
+        "quiz": {
+          "pergunta": "O que mantém o pulmão expandido (sem colapsar) em condições normais?",
+          "opcoes": [
+            "A rigidez da caixa torácica",
+            "A pressão negativa do espaço pleural",
+            "A cartilagem dos brônquios",
+            "A tensão superficial dos alvéolos"
+          ],
+          "correta": 1,
+          "feedback": "Correto! A pressão intrapleural negativa (−5 cmH₂O) \"puxa\" o pulmão contra a parede torácica, mantendo-o expandido."
+        }
+      }
+    ]
+  },
+
+  "digestivo": {
+    "idModelo": "modelo-digestivo",
+    "idAruco": 3,
+    "titulo": "MÓDULO ESTÔMAGO",
+    "intro": {
+      "badge": "Anatomia Gástrica",
+      "titulo": "O Estômago: Reservatório e Digestor",
+      "objetivo": "Ao final desta aula você será capaz de identificar as cinco regiões do estômago, compreender a função de cada uma e correlacionar a anatomia gástrica com patologias comuns como úlcera péptica e câncer gástrico.",
+      "topicos": [
+        "Regiões anatômicas: cárdia, fundo, corpo, antro e piloro",
+        "Tipos celulares da mucosa gástrica e suas secreções",
+        "Mecanismo de proteção da mucosa e quando ele falha",
+        "Esvaziamento gástrico e controle do piloro"
+      ]
+    },
+    "temAnimacao": false,
+    "pontos": [
+      {
+        "id": "hotspot-1",
+        "n": "Cárdia",
+        "t": "Junção Esôfago-Gástrica",
+        "d": {
+          "leigo": "É a \"porta de entrada\" do estômago — onde o esôfago desemboca. Quando essa porta não fecha bem, o ácido do estômago sobe e causa aquela queimação (refluxo).",
+          "estudante": "Região proximal do estômago que circunda o óstio cárdico. Contém glândulas cárdicas secretoras de muco. O esfíncter esofágico inferior (EEI) atua funcionalmente como mecanismo antirrefluxo.",
+          "clinico": "Incompetência do EEI → DRGE (doença do refluxo gastroesofágico). Pressão normal do EEI: 15–30 mmHg. Esôfago de Barrett: metaplasia colunar por refluxo crônico → risco de adenocarcinoma. Adenocarcinoma da junção gastroesofágica: classificação de Siewert."
+        },
+        "quiz": {
+          "pergunta": "O que é o Esôfago de Barrett e por que é clinicamente relevante?",
+          "opcoes": [
+            "Espasmo esofágico causado por estresse",
+            "Metaplasia colunar do esôfago distal por refluxo crônico — risco de adenocarcinoma",
+            "Inflamação aguda da cárdia por H. pylori",
+            "Hérnia de hiato com encarceramento"
+          ],
+          "correta": 1,
+          "feedback": "Correto! O Barrett é considerado lesão pré-maligna — pacientes com displasia de alto grau têm indicação de tratamento endoscópico."
+        }
+      },
+      {
+        "id": "hotspot-2",
+        "n": "Fundo Gástrico",
+        "t": "Câmara de Gás e Reservatório",
+        "d": {
+          "leigo": "É a parte superior e arredondada do estômago, que fica acima da entrada do esôfago. É onde o ar que engolimos fica acumulado — responsável pelo arroto após as refeições.",
+          "estudante": "Porção mais superior do estômago, localizada à esquerda e acima da cárdia. Rico em células parietais (produtoras de HCl e fator intrínseco) e células principais (pepsinogênio). Acomoda ar e expande para receber o alimento.",
+          "clinico": "Acomodação gástrica: relaxamento reflexo vagal do fundo para receber o bolo alimentar sem aumento de pressão. Falha desse mecanismo → dispepsia funcional. Células ECL (enterocromafins) no fundo secretam histamina → estimula células parietais via receptor H2."
+        },
+        "quiz": {
+          "pergunta": "Qual neurotransmissor/hormônio NÃO estimula a secreção de HCl pelas células parietais?",
+          "opcoes": ["Acetilcolina (via vagal)", "Gastrina", "Histamina", "Somatostatina"],
+          "correta": 3,
+          "feedback": "Correto! A somatostatina INIBE a secreção de HCl — é o freio fisiológico da acidez gástrica, liberada pelas células D do antro."
+        }
+      },
+      {
+        "id": "hotspot-3",
+        "n": "Corpo Gástrico",
+        "t": "Principal Zona Secretora",
+        "d": {
+          "leigo": "É a maior parte do estômago — o \"barrigão\" do órgão. Aqui ficam as células que produzem o ácido e as enzimas que começam a digerir as proteínas da comida.",
+          "estudante": "Porção média e maior do estômago. Contém glândulas oxínticas com células parietais (HCl, fator intrínseco) e células principais (pepsinogênio I). A mucosa forma pregas longitudinais chamadas rugas que se distensam com o alimento.",
+          "clinico": "Gastrite atrófica do corpo (tipo A): autoimune, destrói células parietais → acloridria + deficiência de fator intrínseco → anemia perniciosa. Associação com anticorpos anti-célula parietal e anti-fator intrínseco. Risco aumentado de carcinoide gástrico tipo 1."
+        },
+        "quiz": {
+          "pergunta": "A gastrite atrófica autoimune (tipo A) afeta principalmente qual região do estômago?",
+          "opcoes": ["Antro pilórico", "Cárdia", "Corpo e fundo", "Piloro"],
+          "correta": 2,
+          "feedback": "Correto! A gastrite tipo A poupa o antro e ataca corpo/fundo, destruindo células parietais. Já a gastrite por H. pylori (tipo B) começa no antro."
+        }
+      },
+      {
+        "id": "hotspot-4",
+        "n": "Antro Pilórico",
+        "t": "Zona Hormonal e Motora",
+        "d": {
+          "leigo": "É a parte inferior e afunilada do estômago. Aqui o estômago \"amassa\" o alimento em pedaços menores antes de abrir a válvula para o intestino. Também produz um hormônio que diz ao estômago para fazer mais ácido.",
+          "estudante": "Região distal do estômago, rica em células G (gastrina) e células D (somatostatina). A gastrina estimula células parietais do corpo. Possui potente atividade peristáltica que tritura o alimento e propulsiona o quimo ao piloro.",
+          "clinico": "Úlcera antral: associada a H. pylori (90%) — a bactéria coloniza preferencialmente o antro, causa gastrite → hipergastrinemia → hipercloridria → úlcera duodenal ou antral. Síndrome de Zollinger-Ellison: gastrinoma pancreático ou duodenal → hipergastrinemia extrema → úlceras múltiplas e refratárias."
+        },
+        "quiz": {
+          "pergunta": "H. pylori coloniza preferencialmente qual região do estômago e qual é a consequência direta?",
+          "opcoes": [
+            "Fundo → acloridria",
+            "Antro → hipergastrinemia → hipercloridria",
+            "Corpo → destruição de células parietais",
+            "Cárdia → refluxo gastroesofágico"
+          ],
+          "correta": 1,
+          "feedback": "Correto! H. pylori no antro inibe as células D (↓somatostatina) e estimula células G (↑gastrina) → aumento de HCl → úlcera péptica."
+        }
+      },
+      {
+        "id": "hotspot-5",
+        "n": "Piloro",
+        "t": "Válvula de Saída",
+        "d": {
+          "leigo": "É a \"porta de saída\" do estômago — uma válvula muscular que controla quando e quanto alimento passa para o intestino. Abre aos poucos para que o intestino consiga processar sem sobrecarga.",
+          "estudante": "Esfíncter muscular liso que separa o estômago do duodeno. O esvaziamento gástrico é regulado por feedback duodenal: gordura, acidez e osmolaridade elevadas no duodeno inibem o esvaziamento via hormônios (CCK, secretina) e reflexo enterogástrico.",
+          "clinico": "Estenose pilórica do adulto: geralmente por úlcera pilórica cicatrizada → obstrução de saída gástrica → vômitos pós-prandiais tardios, alcalose metabólica hipoclorêmica hipocalêmica. Estenose hipertrófica do lactente: hipertrofia idiopática do músculo pilórico → vômitos em jato após 3–6 semanas de vida."
+        },
+        "quiz": {
+          "pergunta": "Um paciente com estenose pilórica por úlcera apresenta vômitos persistentes. Qual distúrbio ácido-base é esperado?",
+          "opcoes": [
+            "Acidose metabólica hiperclorêmica",
+            "Alcalose metabólica hipoclorêmica hipocalêmica",
+            "Acidose respiratória",
+            "Alcalose respiratória"
+          ],
+          "correta": 1,
+          "feedback": "Correto! A perda de HCl pelo vômito causa alcalose metabólica. O rim tenta compensar retendo H+ e excretando K+ e Na+ → hipocalemia e hipocloremia."
+        }
+      }
+    ]
+  }
+}
