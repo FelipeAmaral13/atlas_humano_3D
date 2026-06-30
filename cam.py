@@ -129,8 +129,6 @@ class Cam:
                     dead.add(ws)
             self._ws_clients -= dead
 
-    # ── API pública ──────────────────────────────────────────────────────────
-
     def status(self) -> dict:
         with self._lock:
             poses = dict(self._poses)

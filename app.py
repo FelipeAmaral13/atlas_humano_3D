@@ -25,8 +25,6 @@ def get_cam() -> Cam:
     return _cam
 
 
-# ── Rotas ────────────────────────────────────────────────────────────────────
-
 @app.route("/")
 def index():
     return send_from_directory(STATIC_DIR, "index.html")

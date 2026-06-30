@@ -7,7 +7,6 @@ const BPM_FAIXAS = [
     { max: 99,  label: 'Taquicardia extrema',      tick: 'Taquicardia'  },
 ];
 
-// ── Estado ────────────────────────────────────────────────────────────────────
 let SISTEMAS_CONFIG = {};
 let sistemaAtivo   = null;
 let nivelAtual     = 'leigo';
@@ -18,7 +17,6 @@ let wsDeteccao     = null;
 const infoPanel = document.getElementById('info-panel');
 const quizPanel = document.getElementById('quiz-panel');
 
-// ── Inicialização ─────────────────────────────────────────────────────────────
 async function init() {
     const res = await fetch('/sistemas_config.json');
     SISTEMAS_CONFIG = await res.json();
@@ -44,7 +42,6 @@ async function init() {
     });
 }
 
-// ── Helpers ───────────────────────────────────────────────────────────────────
 function getModeloAtivo() {
     if (!sistemaAtivo) return null;
     return document.getElementById(SISTEMAS_CONFIG[sistemaAtivo].idModelo);
@@ -60,7 +57,6 @@ function tickBPM(val) {
     return BPM_FAIXAS.find(f => v <= f.max)?.tick ?? 'Taquicardia';
 }
 
-// ── Navegação entre telas ─────────────────────────────────────────────────────
 function mostrarTela(id) {
     document.querySelectorAll('.view-section').forEach(s => s.classList.remove('active'));
     document.getElementById(id).classList.add('active');
@@ -124,7 +120,6 @@ function fecharAR() {
     mostrarTela('view-home');
 }
 
-// ── WebSocket + ancoragem ─────────────────────────────────────────────────────
 function iniciarWebSocket() {
     if (wsDeteccao) wsDeteccao.close();
 
@@ -175,7 +170,6 @@ function processarDeteccao(data) {
     }
 }
 
-// ── Tour guiado ───────────────────────────────────────────────────────────────
 function focarHotspot(indice) {
     tourIndex = indice;
     atualizarInterfaceGuiada();
@@ -221,7 +215,6 @@ function navegarTour(direcao) {
     atualizarInterfaceGuiada();
 }
 
-// ── Quiz ──────────────────────────────────────────────────────────────────────
 function renderizarQuiz(quiz) {
     if (!quiz) { quizPanel.classList.remove('visible'); return; }
 
@@ -255,7 +248,6 @@ function responderQuiz(indice, quiz, opcoesEl) {
     feedback.style.color = acertou ? 'var(--good)' : 'var(--bad)';
 }
 
-// ── Animação e BPM ────────────────────────────────────────────────────────────
 function alternarAnimacao() {
     const modelo = getModeloAtivo();
     if (!modelo) return;
@@ -279,7 +271,6 @@ function alterarBPM(valor) {
     document.getElementById('bpm-tick-atual').textContent = tickBPM(valor);
 }
 
-// ── Nível pedagógico ──────────────────────────────────────────────────────────
 function trocarNivel(nivel) {
     nivelAtual = nivel;
     document.querySelectorAll('.nivel-btn').forEach(b => {
